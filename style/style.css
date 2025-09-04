@@ -1,0 +1,113 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.form-contain {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.form-contain .boxes {
+  display: flex;
+  flex-direction: column;
+  width: 800px;
+  padding: 10px;
+  border: solid 2px #333;
+  border-radius: 10px;
+}
+
+.form-contain .boxes form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.boxes form > .input {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.boxes form .input label {
+  font-size: 20px;
+}
+
+.boxes form .input input,
+select,
+button {
+  padding: 13px 5px;
+  font-size: 18px;
+  border-radius: 8px;
+  outline: none;
+}
+
+form button {
+  font-size: 26px;
+  background-color: green;
+  color: #fff;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: rgb(5, 144, 5);
+}
+
+.already {
+  display: flex;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.already a {
+  margin-left: 8px;
+  color: green;
+  text-decoration: none;
+}
+.already a:hover {
+  text-decoration: underline;
+  color: greenyellow;
+}
+
+.displayDetails {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 10px;
+  width: 800px;
+  border: 2px solid rgb(5, 144, 5);
+  border-radius: 8px;
+}
+
+.details p{
+    font-size: 20px;
+}
+.details h4{
+    color: rgb(5, 144, 5);
+}
+
+.displayButton {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  background-color: rgb(5, 144, 5);
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+.displayButton:hover{
+    background-color: rgb(8, 162, 8);
+}
